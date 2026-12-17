@@ -36,7 +36,3 @@ The tuned Random Forest outperforms the ~76.3% majority-class baseline, achievin
 * `scikit-learn` (`Pipeline`, `GridSearchCV`, `RandomForestClassifier`)
 * Jupyter Notebook
 
-## How to Run
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
